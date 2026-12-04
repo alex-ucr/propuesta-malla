@@ -243,10 +243,8 @@ def build_cursos() -> str:
                               "Optativas de idioma (OPT-004)", "res:opt004",
                               hdr("Sigla", "Nombre del curso", "Créditos", "Unidad académica"), 4)
         for code, nm in items:
-            out.append(rf"{code} & {esc(nm.strip())} & --- & Escuela de Lenguas Modernas \\ \hline")
+            out.append(rf"{code} & {esc(nm.strip())} & 4 & Escuela de Lenguas Modernas \\ \hline")
         out += [r"\end{longtable}", r"\endgroup", ""]
-        out.append(r"{\footnotesize Los créditos de los cursos de idioma se rigen por el plan de estudios de la Escuela de Lenguas Modernas (---: no registrado en esta propuesta).\par}")
-        out.append("")
 
     # optativas de otra disciplina (Excel)
     rows = load_rows()
