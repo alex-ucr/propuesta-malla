@@ -1,0 +1,33 @@
+{
+  "pura": {
+    "I Ciclo": "17 créditos",
+    "II Ciclo": "17 créditos",
+    "III Ciclo": "18 créditos",
+    "IV Ciclo": "16 créditos",
+    "V Ciclo": "15 créditos",
+    "VI Ciclo": "16 créditos",
+    "VII Ciclo": "15 créditos",
+    "VIII Ciclo": "18 créditos",
+    "IX Ciclo": "15 créditos",
+    "X Ciclo": "15 créditos",
+    "OPT-001 — Núcleo en matemática pura": "Corresponde a la categoría OPT-001 de la malla (optativa núcleo en matemática pura).",
+    "OPT-003 — Optativas generales": "Corresponde a la categoría OPT-003 de la malla (optativa general en matemática).",
+    "OPT-004 — Optativas de idioma": "Corresponde a la categoría OPT-004 de la malla (optativa de idioma, ciclos II y III)."
+  },
+  "aplicada": {
+    "I Ciclo": "17 créditos",
+    "II Ciclo": "17 créditos",
+    "III Ciclo": "18 créditos",
+    "IV Ciclo": "18 créditos",
+    "V Ciclo": "15 créditos",
+    "VI Ciclo": "15 créditos",
+    "VII Ciclo": "15 créditos",
+    "VIII Ciclo": "18 créditos",
+    "IX Ciclo": "15 créditos",
+    "X Ciclo": "15 créditos",
+    "OPT-002 — Núcleo en matemática aplicada": "Corresponde a la categoría OPT-002 de la malla (optativa núcleo en matemática aplicada).",
+    "OPT-003 — Optativas generales": "Corresponde a la categoría OPT-003 de la malla (optativa general en matemática).",
+    "OPT-004 — Optativas de idioma": "Corresponde a la categoría OPT-004 de la malla (optativa de idioma, ciclos II y III)."
+  }
+}
+</contents>
