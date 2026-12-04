@@ -233,9 +233,24 @@ def build_cursos() -> str:
     out.append(r"{\footnotesize Los créditos de los cursos de Ciencias Actuariales (CA) se rigen por el plan de estudios de la carrera que los administra (---: no registrado en esta propuesta).\par}")
     out.append("")
 
+    # optativas de idioma OPT-004 (propuesta-lista-cursos.tex)
+    sec = re.search(r"\\subsection\{[^}]*OPT-004[^}]*\}(.*?)\\end\{itemize\}", t, re.S)
+    if sec:
+        items = re.findall(r"\\item\s*\{(LM-\d{4})\s+([^}]*)\}", sec.group(1))
+        out.append(r"\subsection*{Cursos optativos de idioma (OPT-004)}")
+        out.append("")
+        out += longtable_open(r"|l|>{\raggedright\arraybackslash}p{6cm}|c|>{\raggedright\arraybackslash}p{4.2cm}|",
+                              "Optativas de idioma (OPT-004)", "res:opt004",
+                              hdr("Sigla", "Nombre del curso", "Créditos", "Unidad académica"), 4)
+        for code, nm in items:
+            out.append(rf"{code} & {esc(nm.strip())} & --- & Escuela de Lenguas Modernas \\ \hline")
+        out += [r"\end{longtable}", r"\endgroup", ""]
+        out.append(r"{\footnotesize Los créditos de los cursos de idioma se rigen por el plan de estudios de la Escuela de Lenguas Modernas (---: no registrado en esta propuesta).\par}")
+        out.append("")
+
     # optativas de otra disciplina (Excel)
     rows = load_rows()
-    out.append(r"\subsection*{Cursos optativos de otra disciplina (OPT-)}")
+    out.append(r"\subsection*{Cursos optativos de otra disciplina (OPT-005)}")
     out.append("")
     out += longtable_open(r"|l|>{\raggedright\arraybackslash}p{6cm}|c|>{\raggedright\arraybackslash}p{4.2cm}|",
                           "Cursos optativos de otra disciplina", "res:opt-otra",

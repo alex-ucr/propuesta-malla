@@ -73,6 +73,12 @@
       "MA-0928 Procesos estocásticos",
       "CA-917 Estadística matemática II",
       "MA-0795 Tópicos de Computación científica"
+    ],
+    "OPT-004 — Optativas de idioma": [
+      "LM-1030 Estrategias de Lectura en Inglés I",
+      "LM-1031 Inglés Intensivo I (Oral)",
+      "LM-1032 Estrategias de Lectura en Inglés II",
+      "LM-1033 Inglés Intensivo II (Oral)"
     ]
   },
   "aplicada": {
@@ -137,6 +143,12 @@
       "MA-0928 Procesos estocásticos",
       "CA-917 Estadística matemática II",
       "MA-0795 Tópicos de Computación científica"
+    ],
+    "OPT-004 — Optativas de idioma": [
+      "LM-1030 Estrategias de Lectura en Inglés I",
+      "LM-1031 Inglés Intensivo I (Oral)",
+      "LM-1032 Estrategias de Lectura en Inglés II",
+      "LM-1033 Inglés Intensivo II (Oral)"
     ]
   }
 }
